@@ -1,0 +1,676 @@
+/* ARQUIVO: style.css - VERSÃO CORRIGIDA FINAL */
+
+/* --- RESET E FONTES --- */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+body { background-color: #fff; color: #000; overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* CONTAINER GERAL (Mantém tudo alinhado no centro) */
+.central-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    position: relative;
+}
+
+/* --- TOPO --- */
+.top-bar { 
+    background-color: #000; 
+    color: #fff; 
+    text-align: center; 
+    padding: 8px 0; 
+    font-size: 12px; 
+    font-weight: bold; 
+}
+
+/* --- HEADER --- */
+header { 
+    padding: 20px 0; 
+    border-bottom: 1px solid #ddd;
+}
+
+.header-flex { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+}
+
+/* LOGO - Aumentado para ficar igual ao print */
+.logo img { 
+    height: 60px; /* Altura corrigida */
+    width: auto; 
+    display: block;
+}
+
+/* BARRA DE PESQUISA */
+.search-container { 
+    flex: 1; 
+    margin: 0 50px; /* Espaço nas laterais */
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar { 
+    width: 100%;
+    position: relative; 
+    border: 1px solid #000; /* Borda preta sólida */
+    border-radius: 5px; /* Levemente arredondado */
+}
+
+.search-bar input { 
+    width: 100%; 
+    padding: 10px 15px; 
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+    border-radius: 5px;
+}
+
+.search-bar i { 
+    position: absolute; 
+    right: 15px; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ÍCONES DO TOPO */
+.user-actions { 
+    display: flex; 
+    gap: 25px; 
+    font-size: 24px; /* Ícones maiores */
+    align-items: center;
+}
+
+/* --- MENU --- */
+.nav-bar {
+    border-bottom: 2px solid #f0f0f0; /* Linha mais grossa embaixo do menu */
+    padding: 15px 0;
+}
+
+.nav-bar ul { 
+    display: flex; 
+    justify-content: center; 
+    gap: 100px; /* Bem espaçado como no print */
+}
+
+.nav-bar ul li a {
+    font-size: 16px;
+    font-weight: bold;
+    color: #444; /* Cinza escuro */
+}
+.nav-bar ul li a:hover { color: #000; }
+
+/* Destaque para página ativa (Início) */
+.active-link { 
+    color: #000 !important; 
+    text-shadow: 0px 0px 1px #000; /* Simula negrito extra */
+}
+
+
+/* --- BANNER E SETAS --- */
+.main-content { margin-top: 30px; }
+
+.herobox { 
+    position: relative; 
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.hero-banner { 
+    width: 100%; 
+    display: block;
+}
+.hero-banner img { width: 100%; height: auto; display: block; }
+
+/* SETAS PRETAS (FORA DA IMAGEM) */
+.arrow { 
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+    z-index: 10;
+}
+/* Posicionando exatamente nas laterais brancas */
+.arrow-left { left: -50px; } 
+.arrow-right { right: -50px; }
+
+
+/* --- MARCAS (CORREÇÃO TOTAL) --- */
+.brands-section {
+    padding: 0 40px; /* Alinhamento interno */
+    margin-bottom: 60px;
+}
+
+.brands { 
+    display: flex; 
+    justify-content: space-around; /* Espalha as marcas */
+    align-items: flex-start;
+}
+
+.brand-item { 
+    text-align: center;
+    width: 180px; /* Largura fixa para alinhar texto */
+}
+
+/* Círculo da Imagem */
+.brand-image-container { 
+    width: 150px; 
+    height: 150px; 
+    margin: 0 auto 10px auto;
+    /* SEM BACKGROUND COLOR - A imagem já é preta */
+    transition: transform 0.2s;
+}
+
+.brand-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%; /* Garante que fique redondinho */
+}
+
+.brand-item span { 
+    font-weight: bold; 
+    font-size: 20px; 
+    color: #000;
+    display: block;
+    margin-top: 5px;
+}
+.brand-item:hover .brand-image-container { transform: scale(1.05); }
+
+
+/* --- FOOTER --- */
+footer { background-color: #000; color: #fff; padding: 60px 0 20px 0; margin-top: 50px; }
+.footer-cols { display: flex; justify-content: space-between; margin-bottom: 40px; }
+.footer-col h4 { font-size: 18px; margin-bottom: 20px; font-weight: bold;}
+.footer-col ul li { font-size: 13px; margin-bottom: 8px; color: #ccc; }
+.social-icons i { font-size: 22px; margin-right: 15px; }
+.footer-bottom { border-top: 1px solid #333; padding-top: 20px; text-align: center; font-size: 11px; color: #888; }/* ARQUIVO: style.css - VERSÃO CORRIGIDA FINAL */
+
+/* --- RESET E FONTES --- */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+body { background-color: #fff; color: #000; overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* CONTAINER GERAL (Mantém tudo alinhado no centro) */
+.central-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    position: relative;
+}
+
+/* --- TOPO --- */
+.top-bar { 
+    background-color: #000; 
+    color: #fff; 
+    text-align: center; 
+    padding: 8px 0; 
+    font-size: 12px; 
+    font-weight: bold; 
+}
+
+/* --- HEADER --- */
+header { 
+    padding: 20px 0; 
+    border-bottom: 2px solid #ddd;
+}
+
+.header-flex { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+}
+
+/* LOGO - Aumentado para ficar igual ao print */
+.logo img { 
+    height: 120px; /* Altura corrigida */
+    width: auto; 
+    display: block;
+}
+
+/* BARRA DE PESQUISA */
+.search-container { 
+    flex: 1; 
+    margin: 0 50px; /* Espaço nas laterais */
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar { 
+    width: 100%;
+    position: relative; 
+    border: 2px solid #000; /* Borda preta sólida */
+    border-radius: 10px; /* Levemente arredondado */
+}
+
+.search-bar input { 
+    width: 100%; 
+    padding: 10px 15px; 
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+    border-radius: 5px;
+}
+
+.search-bar i { 
+    position: absolute; 
+    right: 15px; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ÍCONES DO TOPO */
+.user-actions { 
+    display: flex; 
+    gap: 25px; 
+    font-size: 24px; /* Ícones maiores */
+    align-items: center;
+}
+
+/* --- MENU --- */
+.nav-bar {
+    border-bottom: 2px solid #000000; /* Linha mais grossa embaixo do menu */
+    padding: 15px 0;
+}
+
+.nav-bar ul { 
+    display: flex; 
+    justify-content: center; 
+    gap: 100px; /* Bem espaçado como no print */
+}
+
+.nav-bar ul li a {
+    font-size: 16px;
+    font-weight: bold;
+    color: #444; /* Cinza escuro */
+}
+.nav-bar ul li a:hover { color: #000; }
+
+/* Destaque para página ativa (Início) */
+.active-link { 
+    color: #000 !important; 
+    text-shadow: 0px 0px 1px #000; /* Simula negrito extra */
+}
+
+
+/* --- BANNER E SETAS --- */
+.main-content { margin-top: 30px; }
+
+.herobox { 
+    position: relative; 
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.hero-banner { 
+    width: 100%; 
+    display: block;
+}
+.hero-banner img { width: 100%; height: auto; display: block; }
+
+/* SETAS PRETAS (FORA DA IMAGEM) */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+    z-index: 10;
+}
+/* Posicionando exatamente nas laterais brancas */
+.arrow-left { left: -90px; } 
+.arrow-right { right: -90px; }
+
+
+/* --- MARCAS (CORREÇÃO TOTAL E CENTRALIZADO COM BANNER) --- */
+
+/* --- MARCAS (CORREÇÃO DE ALINHAMENTO DO TEXTO) --- */
+
+/* --- MARCAS: ALINHAMENTO ABSOLUTO (CORREÇÃO FINAL) --- */
+
+/* --- MARCAS (ALINHAMENTO MATEMÁTICO PERFEITO COM O BANNER) --- */
+
+.brands-section {
+    /* TEM QUE SER A MESMA LARGURA DO BANNER */
+    max-width: 1200px; 
+    width: 100%;
+    margin: 0 auto 60px auto; /* Centraliza o bloco na tela */
+    padding: 0;
+}
+
+.brands { 
+    display: flex; 
+    /* ISSO É O SEGREDO: */
+    /* space-between = Primeiro item cola na esquerda, último na direita */
+    justify-content: space-between; 
+    
+    align-items: flex-start;
+    /* REMOVI O GAP FIXO (o space-between calcula sozinho) */
+    /* REMOVI O TRANSFORM (isso estava entortando tudo) */
+}
+
+.brand-item { 
+    width: 350px; /* Largura fixa da bola */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /* Impede que o item encolha ou estique */
+    flex-shrink: 0; 
+}
+
+/* Círculo da Imagem */
+.brand-image-container { 
+    width: 350px; 
+    height: 350px; 
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.brand-item span { 
+    width: 100%;
+    text-align: center;
+    font-weight: bold; 
+    font-size: 24px; 
+    color: #000;
+    display: block;
+    margin-top: 10px;
+    transform: translateX(5px);
+}
+
+/* --- FOOTER --- */
+footer { background-color: #000; color: #fff; padding: 60px 0 20px 0; margin-top: 50px; }
+.footer-cols { display: flex; justify-content: space-between; margin-bottom: 40px; }
+.footer-col h4 { font-size: 18px; margin-bottom: 20px; font-weight: bold;}
+.footer-col ul li { font-size: 13px; margin-bottom: 8px; color: #ccc; }
+.social-icons i { font-size: 22px; margin-right: 15px; }
+.footer-bottom { border-top: 1px solid #333; padding-top: 20px; text-align: center; font-size: 11px; color: #888; }
+
+/* --- ESTILO DA PÁGINA DE PRODUTOS --- */
+
+/* --- ESTILO DA PÁGINA DE PRODUTOS (CARROSSEL) --- */
+
+.products-section {
+    padding: 20px 0 60px 0;
+    width: 100%;
+}
+
+.brand-wrapper {
+    position: relative; /* Para segurar as setas no lugar */
+    margin-bottom: 50px;
+}
+
+.brand-title {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    margin-left: 10px; /* Alinhado com o início do carrossel */
+    display: inline-block;
+    color: #000;
+}
+
+/* Container que permite os produtos ficarem um ao lado do outro */
+.product-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* Permite rolar para o lado */
+    scroll-behavior: smooth;
+    padding: 10px 5px; /* Espaço para a sombra não cortar */
+    
+    /* Esconde a barra de rolagem para ficar mais limpo */
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+.product-carousel::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+/* Cartão do Produto */
+.product-card {
+    min-width: 250px; /* Largura fixa para cada produto */
+    max-width: 250px;
+    border: 1px solid #eee;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    flex-shrink: 0; /* Garante que não vai encolher */
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 250px;
+    background-color: #fff; /* Fundo branco limpo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.product-image img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+.card-dots {
+    text-align: center;
+    font-size: 8px;
+    color: #ccc;
+    padding: 5px 0;
+    letter-spacing: 2px;
+}
+
+/* Caixa Preta de Informações */
+.product-info {
+    background-color: #000;
+    color: #fff;
+    padding: 15px;
+    text-align: center; /* CENTRALIZADO como pediu */
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.product-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #eee;
+    margin-bottom: 8px;
+    text-transform: none; /* REMOVE O MAIÚSCULO FORÇADO */
+    line-height: 1.3;
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.product-installments {
+    font-size: 11px;
+    color: #aaa;
+}
+
+/* --- SETAS LATERAIS DO CARROSSEL --- */
+.carousel-arrow {
+    position: absolute;
+    top: 55%; /* Centralizado na altura dos produtos */
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    border: 2px solid #fff; /* Borda branca para destacar se passar por cima de algo */
+}
+
+.arrow-prev { left: -25px; }
+.arrow-next { right: -25px; }
+
+.carousel-arrow:hover {
+    background-color: #333;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* --- ESTILO DA PÁGINA SOBRE NÓS --- */
+
+/* Centraliza os blocos na tela */
+.about-section-wrapper {
+    max-width: 800px; /* Largura controlada para não ficar esticado demais */
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* O Cartão Preto (Usado tanto no Quem Somos quanto no Contato) */
+.black-card {
+    background-color: #000;
+    color: #fff;
+    padding: 50px;
+    margin-bottom: 30px; /* Espaço entre um bloco e outro */
+    text-align: center;
+    border-radius: 4px; /* Leve arredondamento nas pontas */
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    text-transform: none;
+}
+
+/* Texto descritivo */
+.about-text {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-align: center; /* Texto centralizado como no print */
+    padding: 0 20px;
+}
+
+/* Imagens da Loja (Bolas) */
+.store-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.store-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%; /* Faz virar bola */
+    overflow: hidden;
+    border: 3px solid #333; /* Borda cinza escura sutil */
+    background-color: #222;
+}
+
+.store-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* A imagem preenche a bola sem esticar */
+}
+
+.address {
+    font-size: 12px;
+    color: #ccc;
+    margin-top: 20px;
+}
+
+/* --- FORMULÁRIO --- */
+.form-group {
+    text-align: left; /* Labels alinhados à esquerda */
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    height: 250px; /* Área de texto bem alta como no print */
+    resize: none;
+}
+
+.btn-submit {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 60px; /* Botão largo */
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #ddd;
+}
